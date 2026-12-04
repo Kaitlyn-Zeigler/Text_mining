@@ -36,5 +36,6 @@ conducted LDA to find two topics and plotted the top 15 words for each. The topi
 what each topic could potentially represent, neither seem to have a distinct theme overall. Topic 2 seems to 
 have more "love" words including "love", "dear", "heart". Otherwise, there isn't too much of a pattern that I
 can distinguish. For example, topic 2 has body words like "eyes", "heart", and "hand" but topic 1 has
-"head" and "hair". 
+"head" and "hair". Finally, I only chose two topics since for three or more topics, there was a lot of overlap between
+them, most sharing the same top words.
  
